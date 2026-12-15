@@ -178,6 +178,8 @@ a { color: inherit; }
 .video-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; max-width: 1240px; margin: 0 auto; }
 .vcard { aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; border: 1.5px solid #d9d9d9; background: #0d0d0d; }
 .vcard video { width: 100%; height: 100%; object-fit: cover; }
+.vcard.ig { aspect-ratio: auto; height: 550px; align-self: start; background: #fff; }
+.vcard.ig iframe { width: 100%; height: 100%; border: 0; display: block; }
 .vcard.empty { display: grid; place-items: center; border-style: dashed; border-color: #555; }
 .vcard.empty span { color: #8a8a8a; text-transform: uppercase; font-size: 13px; font-weight: 700; letter-spacing: .04em; }
 
@@ -283,6 +285,7 @@ a { color: inherit; }
   .card-imgs.phones > :nth-child(2) { display: block; }
   .card-imgs.phones img { height: 300px; }
   .video-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .vcard.ig { height: 392px; }
   .r-grid { grid-template-columns: 1fr; }
   .contact { grid-template-columns: 1fr; padding: 130px var(--pad) 160px; gap: 40px; }
   .form { column-gap: 20px; }
